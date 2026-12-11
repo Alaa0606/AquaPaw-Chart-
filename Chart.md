@@ -1,9 +1,13 @@
 # AquaPaw Chart
 
-## Syfte  
+## Chart – Veckans lärdomar
 
-Syftet med diagrammet är att ge användaren en tydligöversikt över husdjurets vattenintag under en vecka. Användaren kan enkelt se och jämföra hur mycket vatten husdjuret dricker varje dag. 
-
+- Chart används för att presentera information och data i form av diagram.
+- Det gör det enklare att förstå, jämföra och analysera olika värden.
+- Det finns olika typer av diagram, till exempel stapeldiagram, linjediagram och cirkeldiagram.
+- Med hjälp av HTML, CSS och JavaScript kan man skapa och anpassa diagram.
+- Under veckan har vi lärt oss grunderna i Chart och hur man använder det för att presentera data på ett tydligt och visuellt sätt.
+- Syftet är att dela med oss av våra lärdomar så att nya studenter lättare kan förstå hur Chart fungerar.
 
 
 ## Verktyg och kodstruktur 
